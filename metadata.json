@@ -1,0 +1,5 @@
+{
+  "name": "ECU Firmware Tuning Tool",
+  "description": "A web-based tool to analyze, modify, and correct checksums on automotive ECU firmware files.",
+  "requestFramePermissions": []
+}
